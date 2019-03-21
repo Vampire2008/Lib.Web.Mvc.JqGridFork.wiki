@@ -1,8 +1,8 @@
-Welcome to the Lib.Web.Mvc.JqGridFork wiki!
+# Welcome to the Lib.Web.Mvc.JqGridFork wiki!
 
 I made this fork beacause original library I cannot override default values.
 
-#Default values
+## Default values
 For example I need that all columns must be center aligned. But some one special column must be left aligned.
 So in JavaScript I wrote this to align all columns by center.
 ```javascript
@@ -19,7 +19,7 @@ It because generate jqgrid property values only if that not equal to default val
 
 So I write multiple changes to support this. My library generate jqgrid property value if it was setted.
 
-#Constructor
+## Constructor
 Also I rewrote constructor.
 Original constructor used paramaters to set options. For me it was uncomfortable. And Intellisense not work properly.
 ```csharp
@@ -61,7 +61,7 @@ var grid = new JqGridHelper<OrderRow>(new JqGridOptions("Grid")
 });
 ```
 
-#ExtendColumnOptions
+## ExtendColumnOptions
 Also I add new fluid method to `Grid` object `ExtendColumnOptions` that can add some options to columns that cannot add via attributes. For example EditOptionsValues for `<select>` element.
 
 ```csharp
