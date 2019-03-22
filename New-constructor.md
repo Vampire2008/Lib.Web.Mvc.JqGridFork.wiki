@@ -1,4 +1,3 @@
-# Constructor
 Also I rewrote constructor.
 Original constructor used parameters to set options. For me it was uncomfortable. And Intellisense not work properly.
 ```csharp
