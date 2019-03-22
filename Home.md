@@ -9,5 +9,5 @@ My changes in this fork:
 # Using
 For using my JqGrid classes using this namespace:
 ```csharp
-using Lib.Web.Mvc.JqGridFork;`
+using Lib.Web.Mvc.JqGridFork;
 ```
